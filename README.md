@@ -113,7 +113,7 @@ finance-api/
 ### 4.1. Что понадобится
 
 - Node.js 20 или новее с npm.
-- PostgreSQL 14 или новее (в разработке использовался PostgreSQL 19).
+- PostgreSQL 14 или новее (в разработке использовался PostgreSQL 17).
 - Терминал: PowerShell или терминал VS Code.
 - pgAdmin 4 или Prisma Studio — необязательно, для просмотра базы.
 
