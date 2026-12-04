@@ -221,7 +221,7 @@ npx prisma studio
 ![ER-диаграмма Finance API](docs/erd.png)
 
 <details>
-<summary>Та же диаграмма в формате Mermaid</summary>
+<summary>*Жёлтый ключ - первичный ключ (PK), серый ключ - внешний ключ (FK). Связь «один ко многим» показана «вороньей лапкой» на стороне «многие».</summary>
 
 ```mermaid
 erDiagram
