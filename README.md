@@ -641,4 +641,4 @@ Invoke-RestMethod -Uri "http://localhost:3000/api/auth/register" -Method POST -C
 **Автор:** [Балманов К.А]  
 **Учебная группа:** [16РПО]  
 **Дата:** 03.12.2026  
-**Репозиторий GitHub:** [ссылка на репозиторий]
+**Репозиторий GitHub:** [[ссылка на репозиторий]](https://github.com/caroline-stacy/finance-api)
